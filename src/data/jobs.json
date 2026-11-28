@@ -1,0 +1,522 @@
+[
+  {
+    "id": "job-1",
+    "title": "Senior Frontend Engineer",
+    "company": "Vercel",
+    "location": "San Francisco, CA",
+    "type": "Remote",
+    "salaryMin": 9500,
+    "salaryMax": 14000,
+    "experienceLevel": "Senior",
+    "category": "Frontend Development",
+    "postedDate": "2026-11-20",
+    "description": "We are seeking an experienced Senior Frontend Engineer to build high-performance web applications and design next-generation developer tooling. You will lead technical initiatives, architect scalable frontends using React and Next.js, and mentor engineers across global cross-functional teams.",
+    "requirements": [
+      "5+ years of production experience with React, TypeScript, and modern JavaScript standards",
+      "Deep understanding of browser rendering pipelines, Web Vitals, and web performance optimization",
+      "Demonstrated experience designing and maintaining component design systems",
+      "Proven track record delivering robust architectural solutions in fast-paced teams"
+    ],
+    "skills": ["React", "TypeScript", "Next.js", "Performance Optimization", "CSS Architecture", "GraphQL"]
+  },
+  {
+    "id": "job-2",
+    "title": "Full Stack Developer",
+    "company": "Stripe",
+    "location": "Seattle, WA",
+    "type": "Hybrid",
+    "salaryMin": 8500,
+    "salaryMax": 12500,
+    "experienceLevel": "Mid",
+    "category": "Full Stack Development",
+    "postedDate": "2026-11-22",
+    "description": "Join our merchant experience team to design and build reliable, scalable payment dashboards and backend services. You will work across the stack, crafting intuitive user interfaces and bulletproof financial APIs used by millions of businesses worldwide.",
+    "requirements": [
+      "3+ years of professional software engineering experience across client and server stacks",
+      "Proficiency in React, Node.js, and PostgreSQL or relational database systems",
+      "Experience with API design, microservices, and event-driven architectures",
+      "Strong commitment to code quality, testing (unit, integration), and security standards"
+    ],
+    "skills": ["React", "Node.js", "TypeScript", "PostgreSQL", "REST APIs", "Docker"]
+  },
+  {
+    "id": "job-3",
+    "title": "Junior UI/UX Designer & Developer",
+    "company": "Figma",
+    "location": "New York, NY",
+    "type": "On-site",
+    "salaryMin": 4500,
+    "salaryMax": 6500,
+    "experienceLevel": "Entry",
+    "category": "Design & Frontend",
+    "postedDate": "2026-11-25",
+    "description": "Are you passionate about beautiful interfaces and turning design into clean code? Figma is looking for a creative Junior UI/UX Designer & Developer to craft compelling design mockups, wireframes, and interactive prototypes, bridging design and engineering.",
+    "requirements": [
+      "Bachelor's degree in Design, Computer Science, or equivalent practical portfolio experience",
+      "Solid understanding of Figma, design systems, typography, color theory, and accessibility (WCAG)",
+      "Working knowledge of HTML5, CSS3, Flexbox/Grid, and foundational JavaScript/React",
+      "Eager curiosity to learn from senior design technologists and product teams"
+    ],
+    "skills": ["Figma", "UI/UX Design", "HTML/CSS", "JavaScript", "Responsive Design", "Prototyping"]
+  },
+  {
+    "id": "job-4",
+    "title": "Backend Systems Architect",
+    "company": "Datadog",
+    "location": "Boston, MA",
+    "type": "Hybrid",
+    "salaryMin": 11000,
+    "salaryMax": 16500,
+    "experienceLevel": "Senior",
+    "category": "Backend Engineering",
+    "postedDate": "2026-11-18",
+    "description": "Datadog is looking for a seasoned Backend Systems Architect to scale our real-time telemetry processing pipelines handling petabytes of data daily. You will guide technical roadmaps, optimize distributed storage, and guarantee high availability.",
+    "requirements": [
+      "7+ years architecting distributed systems in Go, Rust, or Java",
+      "Extensive knowledge of Kafka, Cassandra, Redis, and high-throughput low-latency pipelines",
+      "Proven experience with cloud platforms (AWS/GCP), Kubernetes, and container orchestration",
+      "Excellent communication and systems design leadership capabilities"
+    ],
+    "skills": ["Go", "Distributed Systems", "Kafka", "Kubernetes", "AWS", "Redis"]
+  },
+  {
+    "id": "job-5",
+    "title": "Cloud DevOps Engineer",
+    "company": "Cloudflare",
+    "location": "Austin, TX",
+    "type": "Remote",
+    "salaryMin": 7500,
+    "salaryMax": 11500,
+    "experienceLevel": "Mid",
+    "category": "DevOps & Cloud",
+    "postedDate": "2026-11-21",
+    "description": "We are seeking a Cloud DevOps Engineer to maintain and enhance our global edge infrastructure and CI/CD automation pipelines. You will collaborate with engineering squads to ensure seamless, zero-downtime releases and resilient infrastructure.",
+    "requirements": [
+      "3+ years managing multi-region cloud infrastructure using Terraform and Ansible",
+      "Hands-on expertise with Linux internals, networking protocols (TCP/IP, BGP, DNS, TLS)",
+      "Strong skills with CI/CD platforms (GitHub Actions, GitLab CI) and container runtimes (Docker, K8s)",
+      "Proficiency in Python or Bash scripting for automation"
+    ],
+    "skills": ["Terraform", "Kubernetes", "Docker", "CI/CD", "AWS", "Linux", "Python"]
+  },
+  {
+    "id": "job-6",
+    "title": "Associate React Developer",
+    "company": "Shopify",
+    "location": "Toronto, ON",
+    "type": "Remote",
+    "salaryMin": 4000,
+    "salaryMax": 5800,
+    "experienceLevel": "Entry",
+    "category": "Frontend Development",
+    "postedDate": "2026-11-26",
+    "description": "Kickstart your frontend engineering journey with Shopify! You will work alongside experienced engineers building merchant storefront features, creating accessible components, and learning production-grade web practices.",
+    "requirements": [
+      "Good foundation in JavaScript (ES6+), React hooks, and state management principles",
+      "Familiarity with HTML semantics, responsive styling, and modern CSS",
+      "Understanding of Git version control, branching, and pull request workflows",
+      "Enthusiasm for problem-solving, clean code conventions, and collaboration"
+    ],
+    "skills": ["React", "JavaScript", "HTML5", "CSS3", "Git", "REST APIs"]
+  },
+  {
+    "id": "job-7",
+    "title": "Machine Learning Engineer",
+    "company": "Anthropic",
+    "location": "San Francisco, CA",
+    "type": "On-site",
+    "salaryMin": 12000,
+    "salaryMax": 18000,
+    "experienceLevel": "Senior",
+    "category": "AI & Machine Learning",
+    "postedDate": "2026-11-19",
+    "description": "Anthropic is looking for a Senior Machine Learning Engineer to advance our frontier AI model evaluation and alignment infrastructure. You will design scalable data pipelines, run model evaluations, and research mechanisms for model interpretability.",
+    "requirements": [
+      "MS or PhD in Computer Science, Machine Learning, or related quantitative field (or equivalent experience)",
+      "5+ years developing deep learning systems with PyTorch, JAX, or TensorFlow",
+      "Experience training or fine-tuning Large Language Models (LLMs) on high-performance GPU clusters",
+      "Strong analytical mindset and deep concern for AI safety and reliability"
+    ],
+    "skills": ["Python", "PyTorch", "LLMs", "Deep Learning", "CUDA", "Distributed Training"]
+  },
+  {
+    "id": "job-8",
+    "title": "Mobile App Engineer (iOS/Android)",
+    "company": "Spotify",
+    "location": "New York, NY",
+    "type": "Hybrid",
+    "salaryMin": 8000,
+    "salaryMax": 12000,
+    "experienceLevel": "Mid",
+    "category": "Mobile Development",
+    "postedDate": "2026-11-23",
+    "description": "Join Spotify's mobile experience squad to build audio player features, offline sync capabilities, and social audio experiences enjoyed by over 600 million active listeners across the globe.",
+    "requirements": [
+      "3+ years building mobile applications using React Native, Flutter, Swift, or Kotlin",
+      "Strong knowledge of mobile UI patterns, audio caching, and state synchronization",
+      "Experience releasing and maintaining apps on Apple App Store or Google Play Store",
+      "Solid unit and UI automated testing practices on mobile"
+    ],
+    "skills": ["React Native", "TypeScript", "iOS", "Android", "Mobile Architecture", "Redux"]
+  },
+  {
+    "id": "job-9",
+    "title": "Cybersecurity Analyst",
+    "company": "CrowdStrike",
+    "location": "Denver, CO",
+    "type": "Remote",
+    "salaryMin": 6800,
+    "salaryMax": 9800,
+    "experienceLevel": "Mid",
+    "category": "Cybersecurity",
+    "postedDate": "2026-11-24",
+    "description": "CrowdStrike is looking for a proactive Cybersecurity Analyst to monitor threat telemetry, investigate security incidents, and conduct vulnerability assessments to defend enterprise workloads against sophisticated threats.",
+    "requirements": [
+      "2-4 years of experience in security operations, threat intelligence, or digital forensics",
+      "Hands-on expertise with SIEM platforms (Splunk, Elastic) and endpoint detection systems",
+      "Relevant security certifications (CompTIA Security+, CySA+, CEH, or CISSP associate)",
+      "Strong knowledge of network protocols, malware behavior, and threat modeling"
+    ],
+    "skills": ["SIEM", "Incident Response", "Vulnerability Assessment", "Network Security", "Python", "Splunk"]
+  },
+  {
+    "id": "job-10",
+    "title": "Junior Data Analyst",
+    "company": "Airbnb",
+    "location": "Seattle, WA",
+    "type": "Hybrid",
+    "salaryMin": 4200,
+    "salaryMax": 6000,
+    "experienceLevel": "Entry",
+    "category": "Data Science & Analytics",
+    "postedDate": "2026-11-27",
+    "description": "Airbnb is seeking an enthusiastic Junior Data Analyst to partner with product managers and marketers. You will extract business insights, create actionable dashboards, and evaluate A/B experiments.",
+    "requirements": [
+      "Degree in Statistics, Mathematics, Data Analytics, Economics, or Computer Science",
+      "Proficient SQL skills to query and join large datasets",
+      "Experience with data visualization tools (Tableau, Power BI, or Looker)",
+      "Basic Python or R for statistical analysis and hypothesis testing"
+    ],
+    "skills": ["SQL", "Tableau", "Python", "Data Visualization", "Excel", "A/B Testing"]
+  },
+  {
+    "id": "job-11",
+    "title": "Product Manager, Developer Tools",
+    "company": "GitHub",
+    "location": "San Francisco, CA",
+    "type": "Remote",
+    "salaryMin": 9000,
+    "salaryMax": 14500,
+    "experienceLevel": "Senior",
+    "category": "Product Management",
+    "postedDate": "2026-11-17",
+    "description": "GitHub is seeking a Senior Product Manager to guide developer platform initiatives, API integrations, and code review workflows. You will define product vision, align cross-functional teams, and champion developer happiness.",
+    "requirements": [
+      "5+ years product management experience managing technical or developer-facing products",
+      "Strong background in software engineering concepts, Git, and developer workflows",
+      "Demonstrated ability to synthesize customer feedback into prioritized backlogs",
+      "Exceptional storytelling, quantitative analysis, and stakeholder alignment abilities"
+    ],
+    "skills": ["Product Strategy", "Agile", "User Research", "Roadmapping", "Developer Experience", "Metrics Analysis"]
+  },
+  {
+    "id": "job-12",
+    "title": "Quality Assurance Automation Engineer",
+    "company": "Netflix",
+    "location": "Los Gatos, CA",
+    "type": "On-site",
+    "salaryMin": 7800,
+    "salaryMax": 11200,
+    "experienceLevel": "Mid",
+    "category": "QA & Testing",
+    "postedDate": "2026-11-21",
+    "description": "Help Netflix deliver flawless streaming experiences across thousands of connected devices. You will build end-to-end automation frameworks, simulate network anomalies, and ensure peak streaming quality.",
+    "requirements": [
+      "3+ years experience in automated software testing (Cypress, Playwright, or Selenium)",
+      "Strong programming skills in JavaScript/TypeScript or Python",
+      "Experience integrating automated test suites into CI/CD pipelines",
+      "Deep understanding of test methodologies, performance testing, and regression analysis"
+    ],
+    "skills": ["Playwright", "Cypress", "TypeScript", "Jest", "CI/CD", "API Testing"]
+  },
+  {
+    "id": "job-13",
+    "title": "Lead Site Reliability Engineer (SRE)",
+    "company": "Slack",
+    "location": "Denver, CO",
+    "type": "Remote",
+    "salaryMin": 10500,
+    "salaryMax": 15800,
+    "experienceLevel": "Senior",
+    "category": "DevOps & Cloud",
+    "postedDate": "2026-11-16",
+    "description": "Ensure Slack remains responsive, reliable, and available 24/7 for hundreds of millions of daily business messages. You will drive chaos engineering, SLO/SLI governance, incident response management, and infrastructure automation.",
+    "requirements": [
+      "6+ years in SRE or Systems Engineering with high-availability web applications",
+      "Deep expertise in observability (Prometheus, Grafana, OpenTelemetry)",
+      "Strong coding proficiency in Go, Python, or Ruby for automation and reliability tooling",
+      "Experience participating in and improving on-call incident triage processes"
+    ],
+    "skills": ["Kubernetes", "Prometheus", "Grafana", "Go", "AWS", "Incident Management"]
+  },
+  {
+    "id": "job-14",
+    "title": "Frontend Engineer (Design Systems)",
+    "company": "Linear",
+    "location": "New York, NY",
+    "type": "Remote",
+    "salaryMin": 8800,
+    "salaryMax": 13000,
+    "experienceLevel": "Mid",
+    "category": "Frontend Development",
+    "postedDate": "2026-11-23",
+    "description": "Linear is revered for its speed, keyboard navigation, and pixel-perfect design. We are looking for a dedicated Frontend Engineer to evolve our design system, write fluid micro-interactions, and push the boundaries of web UI engineering.",
+    "requirements": [
+      "3+ years building high-fidelity client applications with React and CSS/Tailwind",
+      "Meticulous eye for detail, animation curves, accessibility, and micro-interactions",
+      "Experience building component libraries and documenting design tokens",
+      "Strong passion for keyboard shortcuts, fast performance, and refined aesthetic"
+    ],
+    "skills": ["React", "CSS Animation", "Design Systems", "TypeScript", "Framer Motion", "Accessibility"]
+  },
+  {
+    "id": "job-15",
+    "title": "Junior Python Backend Developer",
+    "company": "DoorDash",
+    "location": "Chicago, IL",
+    "type": "Hybrid",
+    "salaryMin": 4500,
+    "salaryMax": 6200,
+    "experienceLevel": "Entry",
+    "category": "Backend Engineering",
+    "postedDate": "2026-11-25",
+    "description": "Join DoorDash's logistics team to build backend microservices that optimize delivery routing and order management. You will write clean, well-tested Python services and collaborate with veteran backend engineers.",
+    "requirements": [
+      "Fundamental knowledge of Python (FastAPI or Django) and relational database concepts",
+      "Understanding of RESTful principles, JSON data formats, and HTTP protocol",
+      "Familiarity with writing unit tests with Pytest",
+      "Eagerness to learn distributed queuing systems (Celery, RabbitMQ) and cloud deployment"
+    ],
+    "skills": ["Python", "FastAPI", "PostgreSQL", "Git", "REST APIs", "Pytest"]
+  },
+  {
+    "id": "job-16",
+    "title": "Principal AI Research Scientist",
+    "company": "OpenAI",
+    "location": "San Francisco, CA",
+    "type": "On-site",
+    "salaryMin": 14000,
+    "salaryMax": 21000,
+    "experienceLevel": "Senior",
+    "category": "AI & Machine Learning",
+    "postedDate": "2026-11-15",
+    "description": "Drive breakthroughs in generative models, reasoning architectures, and neural agent systems. You will lead fundamental research initiatives, publish findings, and translate mathematical discoveries into scalable AI models.",
+    "requirements": [
+      "PhD in Computer Science, Machine Learning, Applied Mathematics, or related field",
+      "Track record of high-impact publications at NeurIPS, ICML, ICLR, or CVPR",
+      "Exceptional mathematical intuition in probability, optimization, and linear algebra",
+      "Proficiency writing custom CUDA kernels and high-performance PyTorch code"
+    ],
+    "skills": ["PyTorch", "Deep Learning", "Mathematics", "CUDA", "Reinforcement Learning", "Transformers"]
+  },
+  {
+    "id": "job-17",
+    "title": "Staff Full Stack Architect",
+    "company": "Atlassian",
+    "location": "Austin, TX",
+    "type": "Hybrid",
+    "salaryMin": 10000,
+    "salaryMax": 15000,
+    "experienceLevel": "Senior",
+    "category": "Full Stack Development",
+    "postedDate": "2026-11-19",
+    "description": "Guide the future architecture of Atlassian Jira and Confluence cloud services. You will modernize legacy layers, unify full-stack developer tooling, and set standard patterns for thousands of engineers.",
+    "requirements": [
+      "8+ years software engineering experience encompassing React, TypeScript, Java/Kotlin, and AWS",
+      "Proven history leading complex migrations and cross-organizational technical initiatives",
+      "Deep expertise in data modeling, caching strategies, and high-concurrency microservices",
+      "Strong mentorship skills and architectural documentation clarity"
+    ],
+    "skills": ["React", "Java", "AWS", "TypeScript", "Microservices", "System Architecture"]
+  },
+  {
+    "id": "job-18",
+    "title": "UI/UX Product Designer",
+    "company": "Notion",
+    "location": "San Francisco, CA",
+    "type": "Remote",
+    "salaryMin": 7200,
+    "salaryMax": 10800,
+    "experienceLevel": "Mid",
+    "category": "Design & Frontend",
+    "postedDate": "2026-11-22",
+    "description": "Notion makes software tool-making feel playful and flexible. We are looking for a Product Designer who can turn intricate workflows into simple, delightful canvas interactions and document editing capabilities.",
+    "requirements": [
+      "3+ years experience in product design for web or desktop productivity tools",
+      "Outstanding portfolio demonstrating end-to-end design craft, wireframing, and user journeys",
+      "Deep fluency in Figma, design systems, and rapid prototyping",
+      "Ability to articulate design trade-offs clearly to product and engineering partners"
+    ],
+    "skills": ["Figma", "UI/UX Design", "Wireframing", "User Research", "Design Systems", "Prototyping"]
+  },
+  {
+    "id": "job-19",
+    "title": "Security Operations Engineer",
+    "company": "Palantir",
+    "location": "Washington, DC",
+    "type": "On-site",
+    "salaryMin": 9500,
+    "salaryMax": 14200,
+    "experienceLevel": "Senior",
+    "category": "Cybersecurity",
+    "postedDate": "2026-11-18",
+    "description": "Palantir is seeking a Senior Security Operations Engineer to protect critical mission platforms and sensitive customer deployments against nation-state adversaries and advanced threats.",
+    "requirements": [
+      "5+ years in defensive security, security architecture, or advanced penetration testing",
+      "In-depth knowledge of identity management (OAuth, SAML, Zero Trust architecture)",
+      "Hands-on experience automating threat remediation in AWS and Azure environments",
+      "Active security clearance or ability to obtain one"
+    ],
+    "skills": ["Zero Trust", "Cloud Security", "Threat Hunting", "IAM", "Python", "Penetration Testing"]
+  },
+  {
+    "id": "job-20",
+    "title": "Junior Web Developer",
+    "company": "Squarespace",
+    "location": "New York, NY",
+    "type": "Hybrid",
+    "salaryMin": 3800,
+    "salaryMax": 5500,
+    "experienceLevel": "Entry",
+    "category": "Frontend Development",
+    "postedDate": "2026-11-26",
+    "description": "Squarespace empowers millions of independent entrepreneurs to succeed online. We are seeking a Junior Web Developer to help build customizable website templates, interactive widgets, and responsive commerce components.",
+    "requirements": [
+      "Proficiency in modern HTML, CSS (Flexbox, Grid), and vanilla JavaScript",
+      "Familiarity with React or Vue and component-based UI development",
+      "Basic understanding of SEO best practices, semantic markup, and cross-browser quirks",
+      "Strong desire to write clean code and learn modern frontend build tooling"
+    ],
+    "skills": ["JavaScript", "HTML5", "CSS3", "React", "Responsive Design", "Git"]
+  },
+  {
+    "id": "job-21",
+    "title": "Data Engineer",
+    "company": "Snowflake",
+    "location": "San Mateo, CA",
+    "type": "Remote",
+    "salaryMin": 8500,
+    "salaryMax": 12800,
+    "experienceLevel": "Mid",
+    "category": "Data Science & Analytics",
+    "postedDate": "2026-11-20",
+    "description": "Build high-throughput data ingestion, transformation, and governance pipelines using Snowflake's Data Cloud. You will model analytical schemas and ensure real-time reporting availability for internal and partner systems.",
+    "requirements": [
+      "3+ years experience developing ELT/ETL pipelines in Python and SQL",
+      "Hands-on experience with dbt, Apache Airflow, and cloud data warehouses",
+      "Strong understanding of dimensional data modeling (Kimball) and schema optimization",
+      "Experience with stream processing (Kafka/Kinesis) is a strong plus"
+    ],
+    "skills": ["SQL", "Python", "Snowflake", "dbt", "Airflow", "Data Warehousing"]
+  },
+  {
+    "id": "job-22",
+    "title": "Mobile iOS Developer",
+    "company": "Robinhood",
+    "location": "Menlo Park, CA",
+    "type": "Hybrid",
+    "salaryMin": 8200,
+    "salaryMax": 12200,
+    "experienceLevel": "Mid",
+    "category": "Mobile Development",
+    "postedDate": "2026-11-21",
+    "description": "Help craft real-time stock trading and crypto charts on iOS with low latency and pixel-level precision. You will work closely with financial engineering and design to bring financial markets to everyone's fingertips.",
+    "requirements": [
+      "3+ years native iOS development experience with Swift and SwiftUI / UIKit",
+      "Deep understanding of concurrency (async/await), WebSocket streams, and animations",
+      "Strong testing habits (XCTest) and adherence to clean architecture principles",
+      "Experience optimizing battery, memory, and launch times on iOS"
+    ],
+    "skills": ["Swift", "SwiftUI", "iOS", "Combine", "XCTest", "WebSockets"]
+  },
+  {
+    "id": "job-23",
+    "title": "Senior React Native Engineer",
+    "company": "Coinbase",
+    "location": "Chicago, IL",
+    "type": "Remote",
+    "salaryMin": 9800,
+    "salaryMax": 14500,
+    "experienceLevel": "Senior",
+    "category": "Mobile Development",
+    "postedDate": "2026-11-19",
+    "description": "Coinbase is looking for a Senior React Native Engineer to architect secure crypto wallet and exchange flows. You will work on cross-platform performance, native bridge modules, and biometric transaction authentication.",
+    "requirements": [
+      "5+ years developing mobile applications, with 3+ years dedicated to React Native",
+      "Experience writing custom native bridge modules in Swift/Objective-C and Kotlin/Java",
+      "Deep understanding of mobile security, keystore encryption, and memory leak prevention",
+      "Proven ability to guide technical architecture and mentor mid-level developers"
+    ],
+    "skills": ["React Native", "TypeScript", "iOS", "Android", "Mobile Security", "Performance"]
+  },
+  {
+    "id": "job-24",
+    "title": "Cloud Security Architect",
+    "company": "Amazon Web Services",
+    "location": "Seattle, WA",
+    "type": "On-site",
+    "salaryMin": 11500,
+    "salaryMax": 17000,
+    "experienceLevel": "Senior",
+    "category": "Cybersecurity",
+    "postedDate": "2026-11-17",
+    "description": "AWS is seeking a Cloud Security Architect to design defensive postures and automated compliance policies for multi-tenant cloud ecosystems. You will define global encryption standards, guardrails, and audit patterns.",
+    "requirements": [
+      "7+ years experience in cloud security, risk mitigation, and infrastructure hardening",
+      "Expert understanding of AWS security services (GuardDuty, IAM, KMS, Security Hub)",
+      "Strong programming proficiency in Python, Go, or Java for automated policy enforcement",
+      "Relevant cloud security certifications (AWS Certified Security Specialty, CISSP)"
+    ],
+    "skills": ["AWS", "Cloud Security", "IAM", "Encryption", "Python", "Compliance"]
+  },
+  {
+    "id": "job-25",
+    "title": "Associate QA Test Analyst",
+    "company": "Epic Games",
+    "location": "Cary, NC",
+    "type": "On-site",
+    "salaryMin": 3600,
+    "salaryMax": 5200,
+    "experienceLevel": "Entry",
+    "category": "QA & Testing",
+    "postedDate": "2026-11-28",
+    "description": "Join Epic Games to test game engine tooling, developer marketplace features, and online services. You will execute test plans, identify edge cases, log detailed bug reports, and verify fixes.",
+    "requirements": [
+      "High attention to detail and methodical approach to reproducing edge cases",
+      "Familiarity with bug tracking tools such as Jira and test management software",
+      "Basic understanding of web technologies (HTML, CSS, JavaScript) and test scripting",
+      "Strong written communication skills for writing clear reproduction steps"
+    ],
+    "skills": ["Manual Testing", "Jira", "Bug Reporting", "Test Cases", "Web QA", "Regression Testing"]
+  },
+  {
+    "id": "job-26",
+    "title": "Full Stack Software Engineer",
+    "company": "HubSpot",
+    "location": "Boston, MA",
+    "type": "Remote",
+    "salaryMin": 8200,
+    "salaryMax": 12000,
+    "experienceLevel": "Mid",
+    "category": "Full Stack Development",
+    "postedDate": "2026-11-24",
+    "description": "HubSpot's customer platform team is hiring a Full Stack Engineer to build intuitive CRM collaboration tools, marketing automation workflows, and developer integrations used by thousands of growing companies.",
+    "requirements": [
+      "3+ years full stack web application development experience",
+      "Strong skills with React, JavaScript/TypeScript, and Java or Node.js backends",
+      "Experience designing clean RESTful APIs and optimizing database queries",
+      "Comfort working in autonomous, collaborative product squads"
+    ],
+    "skills": ["React", "TypeScript", "Node.js", "Java", "REST APIs", "SQL"]
+  }
+]
