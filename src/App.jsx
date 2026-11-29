@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import { ApplicationProvider } from './context/ApplicationContext';
 import Navbar from './components/Navbar';
 import Toast from './components/Toast';
@@ -12,7 +12,7 @@ import './App.css';
 export default function App() {
   return (
     <ApplicationProvider>
-      <BrowserRouter>
+      <HashRouter>
         <div className="app-layout">
           <Navbar />
           <div className="app-main-content">
@@ -38,7 +38,7 @@ export default function App() {
           </footer>
           <Toast />
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </ApplicationProvider>
   );
 }
